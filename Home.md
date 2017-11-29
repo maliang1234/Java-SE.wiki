@@ -1,5 +1,5 @@
 # JAVA SE
-## java小程序中界面的一些要点：
+## 1.java小程序中界面的一些要点：
 ### java小程序中的输出结果换行时只能通过修改drawstring方法的输出位置坐标来实现。要用该方法import语句引入，例如：
       import java.awt.*;
       import java.applet.*;
