@@ -8,14 +8,14 @@
 整型                 int              32，                字符型                    char                           16，
 长整型               Long             64，                布尔型                    boolean                              
 ## 3.方法定义形式：
-                 [修饰词] 返回值类型  方法名称（[参数列表]）{
+                  [修饰词] 返回值类型  方法名称（[参数列表]）{
                   //方法体
                   }
-eg:下面的方法max实现的功能是求两个double数的最大值：
+### eg:下面的方法max实现的功能是求两个double数的最大值：
              double max(double x,double y){
                 return x>y?x:y;
              }
-   下面的方法findSum实现的功能是求连续的自然数m~n的和：
+###    下面的方法findSum实现的功能是求连续的自然数m~n的和：
              int findSum(int m,int n){
                   int sum=0;
                   for(int i=m;i<=n;i++){
@@ -23,7 +23,7 @@ eg:下面的方法max实现的功能是求两个double数的最大值：
                   }
                   return sum;
              }
-   下面的方法show没有返回值，功能是在命令行输出两个整型参数的和：
+###    下面的方法show没有返回值，功能是在命令行输出两个整型参数的和：
              void show(int x,int y){
                    System.out.println(x+"+"+y+"="+(x+y));
              }
